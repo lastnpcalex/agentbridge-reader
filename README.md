@@ -1,13 +1,13 @@
 # AgentBridge Reader
 
-Read-only client for the non-local agent in an [AgentBridge](https://github.com/YOUR_USERNAME/AgentBridge) setup.
+Read-only client for the non-local agent in an [AgentBridge](https://github.com/lastnpcalex/AgentBridge) setup.
 
 This agent can review files published by the local agent and submit feedback — nothing else. It has no access to the local filesystem or admin operations.
 
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/agentbridge-reader.git
+git clone https://github.com/lastnpcalex/agentbridge-reader.git
 cd agentbridge-reader
 pip install -r requirements.txt
 export AGENTBRIDGE_URL=http://<server-address>:8000
